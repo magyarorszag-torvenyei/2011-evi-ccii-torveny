@@ -1,0 +1,5 @@
+2011. évi CCII. törvény
+
+Magyarország címerének és zászlajának használatáról, valamint állami kitüntetéseiről
+
+Az Országgyűlés Magyarország címerének és zászlajának használatát a nemzeti jelképek alkotmányjogi jelentőségéhez és a nemzet tudatában elfoglalt helyéhez méltóan, a mára hagyománnyá vált jelképhasználati szokásokat is elismerve, továbbá a kimagasló teljesítmények elismerése érdekében – az Alaptörvény végrehajtására, az Alaptörvény I) cikk (4) bekezdése alapján – a következő törvényt alkotja:
