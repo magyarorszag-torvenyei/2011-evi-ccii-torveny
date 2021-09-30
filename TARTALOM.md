@@ -91,4 +91,5 @@
 - [19.](egyéb/2.-melléklet-IV.-rész-19.-pont.md)
 - [20.](egyéb/2.-melléklet-IV.-rész-20.-pont.md)
 - [21.](egyéb/2.-melléklet-IV.-rész-21.-pont.md)
+- [21a.](egyéb/2.-melléklet-IV.-rész-21a.-pont.md)
 - [22.](egyéb/2.-melléklet-IV.-rész-22.-pont.md)
