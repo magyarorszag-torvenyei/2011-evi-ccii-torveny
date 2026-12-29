@@ -6,4 +6,4 @@
 
 (3) Az e törvény szerinti állami kitüntetések adományozásáról szóló határozatot a Magyar Közlönyben közzé kell tenni.
 
-(4) A miniszterelnöki előterjesztéssel kapcsolatos teendőket a nemzetpolitikáért felelős miniszter látja el. Az e törvény szerinti állami kitüntetések adományozásával összefüggő további teendőket a Sándor-palota látja el, az ezekkel összefüggő kiadások fedezetét a Sándor-palota költségvetésében kell biztosítani.
+(4) A miniszterelnöki előterjesztéssel kapcsolatos teendőket az általános politikai koordinációért felelős miniszter látja el. Az e törvény szerinti állami kitüntetések adományozásával összefüggő további teendőket a Sándor-palota látja el, az ezekkel összefüggő kiadások fedezetét a Sándor-palota költségvetésében kell biztosítani.
