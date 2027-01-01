@@ -8,7 +8,7 @@
 
 a) – a b) pontban foglalt kivétellel – a feladatköre szerint illetékes miniszter,
 
-b) külföldi állampolgár esetében a külpolitikáért felelős miniszter vagy – külhoni magyar állampolgárra vonatkozóan – a nemzetpolitikáért felelős miniszter
+b) külföldi állampolgár esetében a külpolitikáért felelős miniszter vagy – külhoni magyar állampolgárra vonatkozóan – a magyarságpolitikáért felelős miniszter
 
 tesz javaslatot a miniszterelnöknek az előterjesztésre.
 

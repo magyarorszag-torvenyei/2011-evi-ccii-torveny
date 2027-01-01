@@ -35,7 +35,6 @@
 - [24. §](paragrafus-024.md)
 - [25. §](paragrafus-025.md)
 - [26. §](paragrafus-026.md)
-- [27. §](paragrafus-027.md)
 - [1. melléklet](egyéb/1.-melléklet.md)
 - [1.](egyéb/1.-melléklet-1.-pont.md)
 - [2.](egyéb/1.-melléklet-2.-pont.md)
